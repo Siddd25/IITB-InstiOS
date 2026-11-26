@@ -47,7 +47,7 @@ browser) and the HuggingFace model hub (first-run download).
 
 ---
 
-## 2. End-to-end logic (no code, logic only)
+## 2. End-to-end logic 
 
 ### 2.1 Request lifecycle
 
