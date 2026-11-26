@@ -1,0 +1,75 @@
+# ============================================================================
+# InstiOS / IIT Bombay Campus AI - Python dependencies
+# ----------------------------------------------------------------------------
+# Derived from the imports in app.py, orchestrator.py, instiapp_auth.py,
+# webservices.py, agents/*.py and tools/*.py.
+#
+# Tested with CPython 3.12 (3.10+ is required by the LangChain 1.x stack).
+# Install with:
+#     python -m venv .venv
+#     .venv\Scripts\activate        # Windows
+#     pip install -r requirements.txt
+#     python -m playwright install chromium
+# ============================================================================
+
+# --- Chat UI ----------------------------------------------------------------
+# Chainlit renders the web chat, the side-pane artifact viewer (cl.Pdf/cl.Text),
+# the Action buttons and the per-node Step trace consumed by app.py.
+chainlit>=2.12.0,<3.0.0
+
+# --- Agent orchestration (LangGraph + LangChain) ----------------------------
+langchain>=1.5.0,<2.0.0
+langchain-core>=1.8.0,<2.0.0
+langgraph>=1.2.0,<2.0.0
+langchain-community>=0.4.0,<0.5.0
+langchain-text-splitters>=1.2.0,<2.0.0
+langchain-openai>=1.8.0,<2.0.0
+langchain-groq>=1.2.0,<2.0.0
+langchain-chroma>=1.2.0,<2.0.0
+langchain-huggingface>=1.3.0,<2.0.0
+langchain-tavily>=0.2.18,<1.0.0
+
+# --- Retrieval / knowledge base --------------------------------------------
+chromadb>=1.5.0,<2.0.0
+sentence-transformers>=6.3.0,<7.0.0          # CrossEncoder bge-reranker-v2-m3
+rank-bm25>=0.2.2,<0.3.0                      # used by LangChain BM25Retriever index build
+
+# --- Browser automation -----------------------------------------------------
+# Google Forms inspection/submission and the InstiApp SSO cookie capture.
+playwright>=1.65.0,<2.0.0
+
+# --- Document / PDF handling ------------------------------------------------
+pymupdf>=1.26.0                              # read_pdf + NOC form coordinate filling
+
+# --- Vision / crowd counting ------------------------------------------------
+ultralytics>=8.4.0,<9.0.0
+opencv-python>=4.12.0,<6.0.0
+
+# --- Mock webmail REST service ---------------------------------------------
+fastapi>=0.165.0,<1.0.0
+uvicorn>=0.54.0,<1.0.0
+pydantic>=2.12.0,<3.0.0
+
+# --- HTTP / configuration ---------------------------------------------------
+requests>=2.32.0,<3.0.0
+httpx>=0.28.0,<1.0.0
+python-dotenv>=1.2.0,<2.0.0
+
+# --- Knowledge-base ingestion only (temp.ipynb) -----------------------------
+# Housing the raw ASC HTML pages -> cleaned Markdown/plain-text conversion.
+beautifulsoup4>=4.15.0,<5.0.0
+markdownify>=1.2.0,<2.0.0
+
+# ============================================================================
+# Notes
+# ----------------------------------------------------------------------------
+# * torch / torchvision / transformers are installed automatically by
+#   sentence-transformers and ultralytics. On Windows install the CPU or CUDA
+#   wheel first if you want a specific build, e.g.:
+#       pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# * langchain-classic is only needed by one experimental cell in temp.ipynb
+#   (EnsembleRetriever); the shipped rag_tools.py performs RRF fusion manually,
+#   so it is not a runtime requirement.
+# * The first run downloads BAAI/bge-base-en-v1.5 and BAAI/bge-reranker-v2-m3
+#   (~400 MB) into the HuggingFace cache; yolov8n.pt is already in the repo root.
+# ============================================================================

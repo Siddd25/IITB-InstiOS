@@ -1,0 +1,12 @@
+
+
+| [IIT Bombay Logo](http://www.iitb.ac.in/) | Grading |
+| [Home](https://asc.iitb.ac.in/academic/Grading/statistics/dispCICodes.jsp) |
+
+Online Grade statistics for a particular course
+
+| Statistics of Online Grading being done for Academic Year 2025 & Semester 1 |
+| Course wise Statistics |
+| **Course Code** | IE 643 |
+| **Course Name** | **Deep Learning - Theory and Practice** |
+| **Total Grades Given for are** | **59** | **AA** | **7** | **AB** | **13** | **AP** | **1** | **BB** | **14** | **BC** | **12** | **CC** | **2** | **CD** | **3** | **FR** | **7** | **Total** | **59** | --- | --- | **Total Grades Given for section M are** | **7** | **BB** | **2** | **BC** | **2** | **CC** | **1** | **DD** | **2** | **Total** | **7** |

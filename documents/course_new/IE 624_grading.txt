@@ -1,0 +1,12 @@
+
+
+| [IIT Bombay Logo](http://www.iitb.ac.in/) | Grading |
+| [Home](https://asc.iitb.ac.in/academic/Grading/statistics/dispCICodes.jsp) |
+
+Online Grade statistics for a particular course
+
+| Statistics of Online Grading being done for Academic Year 2025 & Semester 2 |
+| Course wise Statistics |
+| **Course Code** | IE 624 |
+| **Course Name** | **Generative and Agentic Al** |
+| **Total Grades Given for are** | **78** | **AA** | **9** | **AB** | **21** | **BB** | **27** | **BC** | **16** | **CC** | **2** | **CD** | **2** | **FR** | **1** | **Total** | **78** |

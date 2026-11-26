@@ -1,0 +1,17 @@
+
+COURSE INFO for IE 624
+
+**Course deails of IE 624 - Generative and Agentic Al**
+
+| Fields | Content |
+| Course Name | Generative and Agentic Al |
+| Total Credits | 6.0 |
+| Type | Theory |
+| Lecture | 3.0 |
+| Tutorial |
+| Practical |
+| Selfstudy |
+| Half Semester | N |
+| Text Reference | 1) Hands-On Large Language Models: Language Understanding and Generation, by Jay Alammar and Maarten Grootendorst. Publisher: O`Reilly, October 20242) Agentic Artificial Intelligence: Harnessing Al Agents to Reinvent Business, Work, and Life Paperback, by Pascal Bornet, Jochen Wirtz, and Thomas H Davenport. Publisher: Irreplaceable Publishing, March 2025.3) Hands-On Generative Al with Transformers and Diffusion Models, by Omar Sanseviero, Pedro Cuenca, Apolin303241rio Passos, and Jonathan Whitaker. Publisher: Shroff/O`Reilly, December 20244) Generative to Agentic Al: Survey, Conceptualization, and Challenges, by Johannes Schneider. Available online at https://doi.org/10.48550/arXiv.2504.18875, April 20255) GenAl and Agentic Al Handbook: Tools, Strategies, and Use Cases for the Age of Intelligent Systems by Mahesh Athalye. Publisher: Amazon, May 2025 6) LLM Engineer`s Handbook: Master the art of engineering large language models from concept toproduction, by Paul lusztin and Maxime Labonne. Publisher: Packt Publishing, Oct 2024 |
+| Description | The course will cover on the following 5 modules (See Appendix A fordetails) 1. Introduction of Large Language and Vision Language Models 2. Discussion of various LLMs like Lama, Quen, DeepSeek and other opensource models 3. Training and fine-tuning LLM 4. Retrieval Augmented Generations using pre-trained models 5. Model Context Protocol and A2A for building Al agents using LLMs. Each topic will have hands on coding exercises during the class and astake-home assignments. 1. Introduction of Large Language and Vision Language Models: We cover the architectures of the generative Al models like Transformers, Encoder Decoders and autoregressive models. Introduction to prompt engineering. 2. Discussion of various LLMs: We teach how to deploy and use LLM model locally. The focus will be on the open-source models like Lama, Quen, DeepSeek and other recently released models. 3. Training and fine-tuning LLMs: Fine-tuning the pre-trained model using local data for custom operations. 4. Retrieval Augmented Generations: using pre-trained models: Adding available contextual information to enhance performance of LLMS 5. Orchestration of LLMs: protocols like Model Context Protocol( MPC) and A2A (Agent to Agent) for building for interaction between agents. Enhancing the performance of agent using LLMs (Agentic Al) |
+| Last Update | 2025-12-19 11:43:27.718729 |
