@@ -273,7 +273,7 @@ Create a `.env` in the project root (it is git-ignored; `.env` is **not** commit
 
 | Variable | Required | Purpose |
 | --- | --- | --- |
-| `OPENAI_API_KEY` | **Yes** | All agents and the supervisor use `ChatOpenAI`. The Email Agent raises a startup error when the key is absent (its message text mentions GROQ, which is a leftover). |
+| `OPENAI_API_KEY` | **Yes** | All agents and the supervisor use `ChatOpenAI`. The Email Agent raises a startup error when the key is absent|
 | `TAVILY_API_KEY` | Yes, for web search | Backing key for `langchain_tavily.TavilySearch`. |
 | `GROQ_API_KEY` | No (legacy) | `langchain_groq` is still imported; earlier versions used `openai/gpt-oss-120b` on Groq. Not needed by the current OpenAI-based code paths. |
 
